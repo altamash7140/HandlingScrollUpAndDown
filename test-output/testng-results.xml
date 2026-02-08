@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-05T23:39:02 IST" name="Default suite" finished-at="2026-02-05T23:39:40 IST" duration-ms="38437">
+    <groups>
+    </groups>
+    <test started-at="2026-02-05T23:39:02 IST" name="Default test" finished-at="2026-02-05T23:39:40 IST" duration-ms="38437">
+      <class name="com.Coforge.ScrollHandling.ScrollUpAndDown">
+        <test-method signature="easemytripdemo()[pri:0, instance:com.Coforge.ScrollHandling.ScrollUpAndDown@51399530]" started-at="2026-02-05T23:39:02 IST" name="easemytripdemo" finished-at="2026-02-05T23:39:40 IST" duration-ms="38396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- easemytripdemo -->
+      </class> <!-- com.Coforge.ScrollHandling.ScrollUpAndDown -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
